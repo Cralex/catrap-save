@@ -1,0 +1,11 @@
+# Game ROMs and the third-party SGB patch are not part of this repository
+roms/
+build/
+*.gb
+*.gbc
+*.sgb
+*.sav
+*.ram
+*.srm
+__pycache__/
+.DS_Store
