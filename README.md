@@ -112,3 +112,10 @@ docs/                research and technical notes
   the result in an emulator. Claude analysed the ROM, worked out the design,
   wrote the patch code, the build tools (assembler, disassembler and BPS
   writer), the tests and this documentation.
+
+## License
+
+The patch code, tools, patches and documentation in this repository are
+released under the [MIT License](LICENSE). This does not cover *Catrap*
+itself or the SGB Enhanced 1.1 patch, which belong to their respective
+owners and are not included.
